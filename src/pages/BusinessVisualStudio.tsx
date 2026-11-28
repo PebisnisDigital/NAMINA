@@ -6,6 +6,7 @@ import { FamilyStudioPanel } from "../components/FamilyStudioPanel";
 import { WeddingStudioPanel } from "../components/WeddingStudioPanel";
 import { loadViniTemplate, prepareSite, resolveMedia, siteDocumentSchema, type SiteDocument } from "../static/sites";
 import { originalStyleDefaults } from "../static/originalStyle";
+import { whatsappMessageFromUrl, whatsappWithMessage } from "../static/whatsappContact";
 import { StudioTemplateDialog } from "../components/StudioTemplateDialog";
 import { switchSiteTemplate, selectedTemplate } from "../static/templateCatalog";
 import { ClientLogoSettings } from "../components/ClientSiteLogo";
@@ -244,10 +245,10 @@ export function BusinessVisualStudio() {
     } finally { setWorking(false); }
   }
 
-  const field=(label:string,value:string,update:(v:string)=>void,multiline=false)=>
+  const field=(label:string,value:string,update:(v:string)=>void,multiline=false,maxLength?:number)=>
     <label className="studio-v2__field"><span>{label}</span>
-      {multiline?<textarea rows={4} value={value} onChange={e=>update(e.target.value)}/>:
-        <input value={value} onChange={e=>update(e.target.value)}/>}
+      {multiline?<textarea rows={5} maxLength={maxLength} value={value} onChange={e=>update(e.target.value)}/>:
+        <input maxLength={maxLength} value={value} onChange={e=>update(e.target.value)}/>}
     </label>;
   const updateStyle=<K extends keyof OriginalStyle>(key:K,value:OriginalStyle[K])=>
     change(next=>{next.content.original!.style={...originalStyleDefaults,...next.content.original!.style,[key]:value}});
@@ -305,10 +306,19 @@ export function BusinessVisualStudio() {
     }
     if(selected==="contact")return <>
       {field("Nomor WhatsApp",original.contactUrl.replace(/\D/g,"").replace(/^62/,"0"),v=>change(next=>{
+        const profile=next.content.original!;
+        // Preserve old ?text links when the phone number is edited for the first time.
+        if(profile.contactMessage===undefined)profile.contactMessage=whatsappMessageFromUrl(profile.contactUrl);
         const digits=v.replace(/\D/g,"");
-        next.content.original!.contactUrl=digits?"https://wa.me/"+(digits.startsWith("0")?"62"+digits.slice(1):digits):"";
+        profile.contactUrl=digits?"https://wa.me/"+(digits.startsWith("0")?"62"+digits.slice(1):digits.startsWith("8")?"62"+digits:digits):"";
       }))}
-      {field("Tulisan tombol",original.contactLabel||"Japri Saya!",v=>change(next=>{next.content.original!.contactLabel=v}))}
+      {field("Tulisan tombol",original.contactLabel||"Japri Saya!",v=>change(next=>{next.content.original!.contactLabel=v}),false,40)}
+      {field("Pesan WhatsApp otomatis",original.contactMessage??whatsappMessageFromUrl(original.contactUrl),
+        v=>change(next=>{next.content.original!.contactMessage=v}),true,1500)}
+      <p className="studio-v2__inspector-hint">Isi chat yang otomatis muncul saat pengunjung mengetuk tombol WhatsApp. Bisa memakai emoji dan baris baru (maksimal 1.500 karakter).</p>
+      {original.contactUrl&&<a className="studio-v2__test-link"
+        href={whatsappWithMessage(original.contactUrl,original.contactMessage??whatsappMessageFromUrl(original.contactUrl))}
+        target="_blank" rel="noopener noreferrer">Tes isi chat di WhatsApp ↗</a>}
     </>;
     if(selected==="video")return <VideoStudioPanel key={site.slug} site={site} siteId={rowId}
       onChangeVideo={url=>change(next=>{

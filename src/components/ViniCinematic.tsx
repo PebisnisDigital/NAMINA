@@ -3,21 +3,13 @@ import type { CSSProperties, PointerEvent as ReactPointerEvent, WheelEvent as Re
 import type { AssetUrls, OriginalProfile, SiteContent, OriginalMenuIcon } from "../domain/content";
 import { blankOriginal } from "../static/originalSeed";
 import { retryDropboxImage } from "../static/sites";
+import { whatsappWithMessage } from "../static/whatsappContact";
 import { originalFontFamilies, originalShadowValues } from "../static/originalStyle";
 import { NaminaIntroStage } from "./NaminaLogo";
 import { ClientSiteLogo } from "./ClientSiteLogo";
 import { videoSourceForViewport } from "./videoSource";
 import "./ViniCinematic.css";
 
-function contactLink(url: string, message?: string): string {
-  if (!url || message === undefined) return url;
-  try {
-    const parsed = new URL(url);
-    if (message.trim()) parsed.searchParams.set("text", message.trim());
-    else parsed.searchParams.delete("text");
-    return parsed.toString();
-  } catch { return url; }
-}
 function getPageSize() {
   if (typeof window === "undefined") return 2;
   if (window.matchMedia("(max-width: 700px)").matches) return 1;
@@ -538,7 +530,7 @@ export function ViniCinematic({
               </button>
             ))}
           </nav>
-          {presentation === "wedding" ? <button type="button" data-v2-edit={editorMode ? "contact" : undefined} className="vini-cinema__contact-top" onClick={() => selectMenu("Produk")}>{original.contactLabel || "Isi RSVP"}</button> : original.contactUrl ? <a data-v2-edit={editorMode ? "contact" : undefined} className="vini-cinema__contact-top" href={contactLink(original.contactUrl, original.contactMessage)} target="_blank" rel="noopener noreferrer">{original.contactLabel?.trim() || "Japri Saya!"}</a> : null}
+          {presentation === "wedding" ? <button type="button" data-v2-edit={editorMode ? "contact" : undefined} className="vini-cinema__contact-top" onClick={() => selectMenu("Produk")}>{original.contactLabel || "Isi RSVP"}</button> : original.contactUrl ? <a data-v2-edit={editorMode ? "contact" : undefined} className="vini-cinema__contact-top" href={whatsappWithMessage(original.contactUrl, original.contactMessage)} target="_blank" rel="noopener noreferrer">{original.contactLabel?.trim() || "Japri Saya!"}</a> : null}
         </header>
 
         <div className="vini-cinema__main">

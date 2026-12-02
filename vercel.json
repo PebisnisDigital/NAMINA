@@ -57,6 +57,14 @@
   ],
   "rewrites": [
     {
+      "source": "/ridho",
+      "destination": "/ridho/index.html"
+    },
+    {
+      "source": "/ridho/",
+      "destination": "/ridho/index.html"
+    },
+    {
       "source": "/.well-known/oauth-protected-resource/api/mcp",
       "destination": "/api/mcp-oauth?action=resource"
     },
@@ -77,7 +85,7 @@
       "destination": "/vinihtml/index.html"
     },
     {
-      "source": "/((?!api/|clients/|videos/|animated-icons/|robots.txt).*)",
+      "source": "/((?!ridho/|api/|clients/|videos/|animated-icons/|robots.txt).*)",
       "destination": "/index.html"
     }
   ],

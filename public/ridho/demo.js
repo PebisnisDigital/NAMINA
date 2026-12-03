@@ -17,19 +17,8 @@
             window.location.search
         );
 
-        let namaTamu = parameterURL.get("to");
-
-        if (namaTamu) {
-
-            namaTamu = namaTamu.replace(/\+/g, " ");
-
-            // URLSearchParams already decodes query values.
-
-        } else {
-
-            namaTamu = "Tamu Undangan";
-
-        }
+        // URLSearchParams already decodes spaces and encoded literal plus signs.
+        const namaTamu = (parameterURL.get("to") || "").trim() || "Tamu Undangan";
 
         document.getElementById("namaTamuCover").innerText =
             namaTamu;

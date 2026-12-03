@@ -686,6 +686,27 @@ html { scroll-snap-type: y proximity; }
 @media (min-width: 768px) {
 .background-video { object-fit: contain; background: #24151a; }
 }
+
+/* Ridho: responsive controls anchored independently of decorative video */
+#maps { padding: 0; justify-content: flex-start; }
+#maps .background-video { object-fit: contain; background: #080f25; }
+#maps .overlay { background: transparent; }
+#maps .content { position: absolute; inset: 0; max-width: none; pointer-events: none; }
+#maps a.maps-link {
+ position: absolute; left: var(--map-x, 50%); top: calc(50% + min(28dvh, 49.78vw));
+ transform: translate(-50%, -50%); margin: 0; width: min(40%, 22.5dvh);
+ min-height: 44px; display: flex; align-items: center; justify-content: center;
+ padding: 8px 4px; border-radius: 999px; background: #d0ab67;
+ color: #211a10 !important; font-size: clamp(11px, 2.5vw, 16px);
+ letter-spacing: 0; text-align: center; pointer-events: auto;
+}
+#maps a.maps-link:focus-visible, #gift a.gift-link:focus-visible { outline: 3px solid white; outline-offset: 3px; }
+#kalender .countdown { margin: 0; gap: 6px; }
+#kalender .countdown-item { min-width: 54px; padding: 8px; }
+#gift a.gift-link { margin: 8px auto !important; padding: 12px 18px !important; background: #d0ab67 !important; color: #211a10 !important; border-radius: 999px !important; font-size: 14px; text-align: center; }
+#rsvp .content { transform: none; }
+#rsvp { padding-bottom: 100px; background: #10172c; }
+.navigation { right: max(4px, env(safe-area-inset-right)); bottom: max(12px, env(safe-area-inset-bottom)); }
 </style>
 </head>
 
@@ -705,7 +726,7 @@ html { scroll-snap-type: y proximity; }
     </audio>
 
     <!-- Tombol musik -->
-    <button class="music-button"
+    <button class="music-button" aria-label="Putar atau jeda musik"
             id="musicButton"
             data-ridho-action="toggleMusic">
 
@@ -888,7 +909,7 @@ html { scroll-snap-type: y proximity; }
    rel="noopener noreferrer"
    class="maps-link">
 
-    📍 KLIK MAPS LOKASI DISINI
+    Buka Google Maps
 
 </a>
 
@@ -1133,12 +1154,12 @@ html { scroll-snap-type: y proximity; }
     <div class="navigation">
 
         <!-- Tombol halaman sebelumnya -->
-        <button data-ridho-action="halamanSebelumnya">
+        <button aria-label="Halaman sebelumnya" data-ridho-action="halamanSebelumnya">
             ↑
         </button>
 
         <!-- Tombol halaman berikutnya -->
-        <button data-ridho-action="halamanBerikutnya">
+        <button aria-label="Halaman berikutnya" data-ridho-action="halamanBerikutnya">
             ↓
         </button>
 

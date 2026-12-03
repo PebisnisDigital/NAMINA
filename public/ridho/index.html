@@ -711,7 +711,25 @@ html { scroll-snap-type: y proximity; }
  #kalender .countdown { top: calc(50% - min(14dvh, 24.89vw)); }
 }
 #kalender .countdown-item { min-width: 54px; padding: 8px; }
-#gift a.gift-link { margin: 8px auto !important; padding: 12px 18px !important; background: #d0ab67 !important; color: #211a10 !important; border-radius: 999px !important; font-size: 14px; text-align: center; }
+/* Wedding Gift: align the HTML links with the gold buttons in the 9:16 artwork. */
+#gift { padding: 0; }
+#gift .background-video { object-fit: contain; background: #24151a; }
+#gift .content {
+ position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+ width: min(100%, 56.25dvh); height: min(100dvh, 177.7778vw);
+ max-width: none; margin: 0; pointer-events: none; container-type: inline-size;
+}
+#gift a.gift-link {
+ position: absolute; left: 35.2%; transform: translate(-50%, -50%);
+ width: 33.6%; height: 4.2%; margin: 0 !important;
+ padding: 0 1.3% 0 5.8% !important;
+ display: flex !important; align-items: center; justify-content: center;
+ background: transparent !important; color: #fff !important;
+ border-radius: 999px; font-size: clamp(9px, 2.15cqw, 16px);
+ line-height: 1.08; text-align: center; pointer-events: auto;
+}
+#gift a.gift-link[data-ridho-action="copyRekening"] { top: 39.45%; }
+#gift a.gift-link:not([data-ridho-action]) { top: 46%; }
 #rsvp .content { transform: none; }
 #rsvp { padding-bottom: 100px; background: #10172c; }
 .navigation { right: max(4px, env(safe-area-inset-right)); bottom: max(12px, env(safe-area-inset-bottom)); }

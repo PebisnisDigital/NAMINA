@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Generator Undangan — Ridho &amp; Citra</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#171d30;--gold:#d9ba79;--text:#f7f4ed;--muted:#b6bdce;--line:#3b4050}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#26334d,var(--bg) 55%);font:15px/1.6 system-ui,sans-serif;color:var(--text)}
+main{max-width:920px;margin:auto;padding:32px 18px 48px}header{text-align:center;margin-bottom:26px}h1{font:clamp(32px,6vw,50px)/1.2 Georgia,serif;color:var(--gold);margin:8px 0}h2{font-size:19px;margin:0 0 14px}.eyebrow{font-size:11px;letter-spacing:3px;color:var(--gold);font-weight:700}p{margin:0 0 14px}.muted,small{color:var(--muted)}.layout{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;min-width:0}label{display:block;font-weight:650;margin:14px 0 6px}input,textarea{width:100%;background:#0e1425;color:var(--text);border:1px solid #555b70;border-radius:10px;padding:12px;font:inherit;min-width:0}textarea{min-height:230px;resize:vertical}input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}button,a.action{border:0;border-radius:10px;min-height:46px;padding:12px 14px;font:inherit;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;gap:8px;background:var(--gold);color:#251c0e}button.secondary,a.secondary{background:transparent;color:var(--text);border:1px solid #777d8c}button.wa{background:#1b9857;color:white}button:disabled{opacity:.45;cursor:not-allowed}a[aria-disabled=true]{pointer-events:none;opacity:.45} .actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.wide{width:100%;margin-top:10px}.preview{padding:28px 16px;border:1px solid #9b8455;border-radius:14px;background:linear-gradient(160deg,#26334d,#101629 70%);text-align:center;overflow-wrap:anywhere}.preview h2{font:32px Georgia,serif;color:var(--gold);margin:12px 0}.preview hr{border:0;border-top:1px solid #776442;margin:22px 0}.preview strong{display:block;font:700 23px Georgia,serif;margin:8px 0 20px}.fake{display:inline-block;border-radius:8px;background:var(--gold);color:#251c0e;padding:9px 16px}.url{word-break:break-all;font-size:13px}.message{white-space:pre-wrap;overflow-wrap:anywhere;background:#0e1425;padding:14px;border-radius:10px;font-size:14px}.notice{min-height:24px;margin-top:10px;color:#b8e9c7}footer{text-align:center;margin-top:22px;font-size:12px}footer a{color:var(--gold)}@media(max-width:680px){.layout{grid-template-columns:1fr}main{padding-top:22px}.panel{padding:16px}}
+</style>
+<script src="/ridho/generator.js" defer></script>
+</head>
+<body><main>
+<header><div class="eyebrow">NAMINA · WEDDING TOOLS</div><h1>Ridho &amp; Citra</h1><p class="muted">Generator undangan personal · 27 Desember 2026</p></header>
+<div class="layout">
+<section class="panel"><h2>1. Buat undangan personal</h2>
+<label for="guest">Nama tamu</label><input id="guest" maxlength="150" autocomplete="off" placeholder="Contoh: One Adek">
+<label for="phone">Nomor WhatsApp (opsional)</label><input id="phone" type="tel" autocomplete="off" placeholder="Contoh: 081234567890"><small>Tanpa nomor, pilih penerima di WhatsApp.</small>
+<label for="template">Teks pesan WhatsApp</label><textarea id="template" spellcheck="true">Assalamu’alaikum Wr. Wb.
+
+Kepada Yth. {nama},
+
+Dengan penuh kebahagiaan, kami mengundang Anda untuk menghadiri pernikahan Ridho &amp; Citra.
+
+Berikut undangan kami:
+{link}
+
+Merupakan suatu kehormatan bagi kami apabila Anda berkenan hadir dan memberikan doa restu.
+
+Wassalamu’alaikum Wr. Wb.</textarea>
+<small>Gunakan {nama} dan {link} untuk mengisi nama tamu dan tautan secara otomatis.</small>
+<button id="reset" class="secondary wide" type="button">Reset pesan</button>
+</section>
+<section class="panel"><h2>2. Preview &amp; bagikan</h2>
+<div class="preview"><div class="eyebrow">THE WEDDING OF</div><h2>Ridho &amp; Citra</h2><p class="muted">Minggu, 27 Desember 2026</p><hr><div>Kepada Yth.</div><strong id="previewName">Tamu Undangan</strong><span class="fake">Buka Undangan</span></div>
+<label for="url">Link personal</label><input id="url" class="url" readonly>
+<div class="actions"><button id="copyLink" type="button">Salin Link</button><a class="action secondary" id="testLink" target="_blank" rel="noopener noreferrer">Tes Undangan</a></div>
+<label for="previewMessage">Preview pesan</label><div class="message" id="previewMessage"></div>
+<button id="copyMessage" class="secondary wide" type="button">Salin Pesan</button><button id="send" class="wa wide" type="button">Kirim via WhatsApp</button>
+<p id="notice" class="notice" role="status" aria-live="polite"></p>
+</section></div>
+<footer>Nama dan nomor tidak disimpan oleh generator. WhatsApp dibuka setelah Anda menekan tombol kirim.<br><a href="/ridho">Kembali ke undangan</a></footer>
+</main></body></html>

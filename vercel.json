@@ -21,6 +21,19 @@
   },
   "headers": [
     {
+      "source": "/ridho/generator(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        }
+      ]
+    },
+    {
       "source": "/(.*)",
       "headers": [
         {
@@ -56,6 +69,14 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/ridho/generator",
+      "destination": "/ridho/generator.html"
+    },
+    {
+      "source": "/ridho/generator/",
+      "destination": "/ridho/generator.html"
+    },
     {
       "source": "/ridho",
       "destination": "/ridho/index.html"

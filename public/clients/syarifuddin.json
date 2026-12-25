@@ -17,51 +17,44 @@
           "icon": "person"
         },
         "karir": {
-          "icon": "briefcase"
+          "icon": "briefcase",
+          "slideSpeed": 30
         },
         "skill": {
-          "icon": "sliders"
+          "icon": "sliders",
+          "slideSpeed": 30
         },
         "karya": {
-          "icon": "image",
-          "slideSpeed": 24
+          "icon": "award",
+          "slideSpeed": 30
         },
         "produk": {
-          "icon": "award",
-          "slideSpeed": 24
+          "icon": "shopping",
+          "slideSpeed": 30
         }
       },
-      "logo": {
-        "mode": "text",
-        "text": "SYARIF NANGJU",
-        "color": "#e6b77b",
-        "fontFamily": "montserrat",
-        "fontSize": 25,
-        "imageUrl": "",
-        "imageWidth": 140
-      },
       "style": {
-        "backgroundColor": "#08111d",
-        "textColor": "#f0f3f7",
-        "accentColor": "#e6b77b",
-        "buttonColor": "#d9b278",
-        "buttonTextColor": "#08111d",
-        "borderColor": "#526b83",
-        "fontFamily": "montserrat",
-        "titleScale": 0.85,
-        "bodyScale": 0.95,
-        "roleScale": 0.9,
+        "shadow": "soft",
+        "cardGap": 14,
+        "bodyScale": 1,
         "menuScale": 1,
-        "layoutPreset": "original",
-        "contentMargin": 70,
-        "topSpacing": 35,
-        "factColumns": 3,
-        "galleryColumns": 2,
-        "cardGap": 12,
-        "buttonRadius": 12,
+        "roleScale": 1,
+        "textColor": "#fff5ed",
+        "fontFamily": "montserrat",
+        "titleScale": 1,
+        "topSpacing": 40,
+        "accentColor": "#f34b53",
+        "borderColor": "#b67b78",
         "borderWidth": 1,
+        "buttonColor": "#b5232b",
+        "factColumns": 3,
+        "buttonRadius": 15,
+        "layoutPreset": "original",
         "buttonVariant": "solid",
-        "shadow": "soft"
+        "contentMargin": 90,
+        "galleryColumns": 2,
+        "backgroundColor": "#08080c",
+        "buttonTextColor": "#ffffff"
       },
       "contactUrl": "",
       "contactLabel": "Hubungi Saya",

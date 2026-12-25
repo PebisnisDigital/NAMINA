@@ -200,7 +200,7 @@ export function ViniCinematic({
     ? (activeSection as OriginalProfile["karya"]).items.map((item) => ({
       id: item.id,
       title: item.title,
-      eyebrow: activeMenu === "Karya" ? "Karya Website" : "Produk",
+      eyebrow: activeMenu === "Karya" ? (original.menuTitles?.karya === "Proyek" ? "Proyek Engineering" : "Karya Website") : (original.menuTitles?.produk === "Pelatihan" ? "Sertifikasi & Pelatihan" : "Produk"),
       detail: item.description,
       accent: item.color,
       glow: "#3e1c29",

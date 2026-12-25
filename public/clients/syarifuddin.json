@@ -1,0 +1,495 @@
+{
+  "slug": "syarifuddin",
+  "presentation": "original",
+  "content": {
+    "schemaVersion": 1,
+    "template": "ORIGINAL",
+    "original": {
+      "menuTitles": {
+        "nama": "Profil",
+        "karir": "Karier",
+        "skill": "Keahlian",
+        "karya": "Proyek",
+        "produk": "Pelatihan"
+      },
+      "menuSettings": {
+        "nama": {
+          "icon": "person"
+        },
+        "karir": {
+          "icon": "briefcase"
+        },
+        "skill": {
+          "icon": "sliders"
+        },
+        "karya": {
+          "icon": "image",
+          "slideSpeed": 24
+        },
+        "produk": {
+          "icon": "award",
+          "slideSpeed": 24
+        }
+      },
+      "logo": {
+        "mode": "text",
+        "text": "SYARIF NANGJU",
+        "color": "#e6b77b",
+        "fontFamily": "montserrat",
+        "fontSize": 25,
+        "imageUrl": "",
+        "imageWidth": 140
+      },
+      "style": {
+        "backgroundColor": "#08111d",
+        "textColor": "#f0f3f7",
+        "accentColor": "#e6b77b",
+        "buttonColor": "#d9b278",
+        "buttonTextColor": "#08111d",
+        "borderColor": "#526b83",
+        "fontFamily": "montserrat",
+        "titleScale": 0.85,
+        "bodyScale": 0.95,
+        "roleScale": 0.9,
+        "menuScale": 1,
+        "layoutPreset": "original",
+        "contentMargin": 70,
+        "topSpacing": 35,
+        "factColumns": 3,
+        "galleryColumns": 2,
+        "cardGap": 12,
+        "buttonRadius": 12,
+        "borderWidth": 1,
+        "buttonVariant": "solid",
+        "shadow": "soft"
+      },
+      "contactUrl": "",
+      "contactLabel": "Hubungi Saya",
+      "nama": {
+        "intro": "PROFIL PROFESIONAL",
+        "subtitle": "",
+        "description": "Engineer dengan pengalaman profesional di perkeretaapian, telekomunikasi, instrumentasi, jaringan IT, pengendalian mutu, dan manajemen konstruksi. Berfokus pada kualitas, keselamatan, serta keandalan sistem.",
+        "items": [
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000013",
+            "label": "Bidang",
+            "value": "Teknik Elektro & Telekomunikasi",
+            "icon": 8121313
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000014",
+            "label": "Pengalaman",
+            "value": "Karier profesional 2006–2026",
+            "icon": 8121304
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000015",
+            "label": "Spesialisasi",
+            "value": "Railway Signalling & SCADA",
+            "icon": 8121297
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000016",
+            "label": "Pendidikan S1",
+            "value": "Teknik Elektro · Universitas Sriwijaya (1999–2003)",
+            "icon": 8121313
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000017",
+            "label": "Pendidikan D3",
+            "value": "Teknik Telekomunikasi · Politeknik Negeri Sriwijaya (1996–1999)",
+            "icon": 8121312
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000018",
+            "label": "Bahasa",
+            "value": "Indonesia & Inggris",
+            "icon": 8121267
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000019",
+            "label": "Fokus",
+            "value": "Kualitas, keselamatan & keandalan sistem",
+            "icon": 8121307
+          }
+        ]
+      },
+      "karir": {
+        "intro": "PERJALANAN PROFESIONAL",
+        "subtitle": "PENGALAMAN KERJA 2006–2026",
+        "description": "Dari rekayasa infrastruktur jaringan hingga pengawasan sistem persinyalan, SCADA dan telekomunikasi perkeretaapian.",
+        "items": [
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000020",
+            "label": "2024–2026",
+            "value": "Signalling & SCADA Engineer · PT LAPI Ganesha Utama · MK proyek perkeretaapian",
+            "icon": 8121304
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000021",
+            "label": "2022–2024",
+            "value": "Telecommunication Expert · PT LAPI Ganeshatama Consulting · MK perkeretaapian",
+            "icon": 8121304
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000022",
+            "label": "2021",
+            "value": "QC Inspector (E/I) · PT IKPT · Proyek Acrylic Acid Nippon Shokubai Indonesia",
+            "icon": 8121309
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000023",
+            "label": "2020",
+            "value": "Telecommunication Inspector · PT SMEC International · LRT Palembang",
+            "icon": 8121299
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000024",
+            "label": "2019",
+            "value": "QC Inspector (E/I) · PT IKPT · Proyek NPE Chandra Asri",
+            "icon": 8121272
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000025",
+            "label": "2017–2019",
+            "value": "QC Inspector (Telecommunication & Signalling) · PT Metro One Consortium · MRT Jakarta",
+            "icon": 8121304
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000026",
+            "label": "2012–2017",
+            "value": "QC & System Completion Engineer · PT Rekayasa Industri · Banyu Urip EPC-5",
+            "icon": 8121309
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000027",
+            "label": "2010–2012",
+            "value": "IT / Network Engineer · PT Telekomunikasi Selular",
+            "icon": 8121299
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000028",
+            "label": "2006–2010",
+            "value": "Network System Engineer · PT Buana Centra Swakarsa",
+            "icon": 8121272
+          }
+        ]
+      },
+      "skill": {
+        "intro": "KOMPETENSI TEKNIS",
+        "subtitle": "BIDANG KEAHLIAN",
+        "description": "Keahlian multidisiplin dalam engineering, konstruksi, integrasi, pengendalian mutu, dan kesiapan operasional.",
+        "items": [
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000001",
+            "label": "Kompetensi",
+            "value": "Railway Signalling & SCADA",
+            "icon": 8121272
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000002",
+            "label": "Kompetensi",
+            "value": "Telekomunikasi & integrasi sistem",
+            "icon": 8121262
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000003",
+            "label": "Kompetensi",
+            "value": "Network Infrastructure & Fiber Optic",
+            "icon": 8121290
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000004",
+            "label": "Kompetensi",
+            "value": "Server, Linux & Database",
+            "icon": 8121279
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000005",
+            "label": "Kompetensi",
+            "value": "Instrumentasi & Electrical",
+            "icon": 8121272
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000006",
+            "label": "Kompetensi",
+            "value": "Engineering Review & Dokumentasi",
+            "icon": 8121262
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000007",
+            "label": "Kompetensi",
+            "value": "Construction Management",
+            "icon": 8121290
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000008",
+            "label": "Kompetensi",
+            "value": "Quality Assurance & Quality Control",
+            "icon": 8121279
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000009",
+            "label": "Kompetensi",
+            "value": "Testing & Commissioning (FAT/SAT/UCO)",
+            "icon": 8121272
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000010",
+            "label": "Kompetensi",
+            "value": "Project Handover & Technical Standards",
+            "icon": 8121262
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000011",
+            "label": "Kompetensi",
+            "value": "Security, Surveillance & Safety Systems",
+            "icon": 8121290
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000012",
+            "label": "Kompetensi",
+            "value": "Public Address & Communication Systems",
+            "icon": 8121279
+          }
+        ]
+      },
+      "karya": {
+        "intro": "PORTOFOLIO ENGINEERING",
+        "subtitle": "PENGALAMAN PROYEK",
+        "description": "Proyek yang tercatat dalam riwayat profesional.",
+        "items": [
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000029",
+            "title": "Stasiun Banjarsari & Merapi",
+            "description": "2024–2026 · Konsultan Manajemen Konstruksi, PT LAPI Ganesha Utama. Mengawasi pekerjaan persinyalan dan SCADA termasuk mutu, integrasi sistem, pengujian serta kesiapan operasional.",
+            "link": "",
+            "imageAssetId": null,
+            "color": "#4e809e",
+            "motif": "road"
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000030",
+            "title": "Intermediate Block Prabumulih–Simpang",
+            "description": "2022–2024 · Telecommunication Expert, PT LAPI Ganeshatama Consulting. Pengawasan jaringan telekomunikasi, review desain dan koordinasi integrasi persinyalan elektrik.",
+            "link": "",
+            "imageAssetId": null,
+            "color": "#59819c",
+            "motif": "monogram"
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000031",
+            "title": "Acrylic Acid – Nippon Shokubai Indonesia",
+            "description": "2021 · QC Inspector E/I, PT IKPT. Pengendalian mutu instalasi instrumentasi, inspeksi material, pengujian dan dukungan serah terima.",
+            "link": "",
+            "imageAssetId": null,
+            "color": "#be8a45",
+            "motif": "storm"
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000032",
+            "title": "LRT Palembang",
+            "description": "2020 · Telecommunication Inspector, SMEC International. Pemeriksaan instalasi, dokumentasi teknis, pengujian, dan pengendalian mutu sistem telekomunikasi.",
+            "link": "",
+            "imageAssetId": null,
+            "color": "#4e809e",
+            "motif": "road"
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000033",
+            "title": "NPE – Chandra Asri Petrochemical",
+            "description": "2019 · QC Inspector E/I, PT IKPT. Pengawasan inspeksi, kualitas instalasi instrumentasi dan pengujian sesuai spesifikasi proyek.",
+            "link": "",
+            "imageAssetId": null,
+            "color": "#be8a45",
+            "motif": "storm"
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000034",
+            "title": "MRT Jakarta",
+            "description": "2017–2019 · QC Inspector Telecommunication & Signalling, Metro One Consortium. Pengendalian mutu peralatan dan pelaksanaan sistem kereta api.",
+            "link": "",
+            "imageAssetId": null,
+            "color": "#557c92",
+            "motif": "road"
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000035",
+            "title": "Banyu Urip EPC-5",
+            "description": "2012–2017 · QC Engineer dan System Completion Engineer, PT Rekayasa Industri. Pengendalian kualitas dan penyelesaian sistem telekomunikasi serta keamanan industri.",
+            "link": "",
+            "imageAssetId": null,
+            "color": "#af8c62",
+            "motif": "monogram"
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000036",
+            "title": "Infrastruktur jaringan & website",
+            "description": "2008–2011 · Proyek lepas jaringan berbasis Linux untuk DIKANET, SUKANET dan Rumah Cahaya-Net, serta pengembangan website SD Madani Cilegon.",
+            "link": "",
+            "imageAssetId": null,
+            "color": "#618d9a",
+            "motif": "bot"
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000037",
+            "title": "Sistem jaringan perusahaan",
+            "description": "2006–2012 · Pengalaman perancangan dan pemeliharaan infrastruktur IT, monitoring, konektivitas, dan pengembangan sistem fleet management.",
+            "link": "",
+            "imageAssetId": null,
+            "color": "#6b89aa",
+            "motif": "bot"
+          }
+        ]
+      },
+      "produk": {
+        "intro": "PENGEMBANGAN PROFESIONAL",
+        "subtitle": "SERTIFIKASI & PELATIHAN",
+        "description": "Pelatihan teknis dan manajemen yang tercatat dalam CV.",
+        "items": [
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000038",
+            "title": "SKA Ahli Madya Elektrikal",
+            "description": "2024 · Ahli Madya Elektrikal Konstruksi Bangunan Gedung.",
+            "link": "",
+            "imageAssetId": null,
+            "color": "#bfa06d",
+            "motif": "monogram"
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000039",
+            "title": "AI for Work & Career Readiness",
+            "description": "2026 · Pelatihan Google AI Products melalui HackTiv8.",
+            "link": "",
+            "imageAssetId": null,
+            "color": "#7294ad",
+            "motif": "bot"
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000040",
+            "title": "Terampil Bekerja dengan AI",
+            "description": "2026 · Pelatihan nasional EDUKASA: pengelolaan dokumen, data dan presentasi.",
+            "link": "",
+            "imageAssetId": null,
+            "color": "#7294ad",
+            "motif": "bot"
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000041",
+            "title": "Programmable Logic Controller",
+            "description": "2003 · PLC Practical Training, BLPT Serpong.",
+            "link": "",
+            "imageAssetId": null,
+            "color": "#4f809e",
+            "motif": "monogram"
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000042",
+            "title": "Linux & Computer Networking",
+            "description": "2004–2005 · Pelatihan sistem operasi Linux dan jaringan komputer, PT Triguna Megatama.",
+            "link": "",
+            "imageAssetId": null,
+            "color": "#4f809e",
+            "motif": "bot"
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000043",
+            "title": "Linux Networking for Trainer",
+            "description": "2008 · BPPT, Jakarta.",
+            "link": "",
+            "imageAssetId": null,
+            "color": "#628ea0",
+            "motif": "community"
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000044",
+            "title": "Internal Audit ISO 9001:2000",
+            "description": "2008 · Pelatihan audit internal sistem manajemen mutu.",
+            "link": "",
+            "imageAssetId": null,
+            "color": "#bfa06d",
+            "motif": "monogram"
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000045",
+            "title": "Disaster Recovery Planning",
+            "description": "2009 · Pelatihan DRP, Jakarta.",
+            "link": "",
+            "imageAssetId": null,
+            "color": "#7392a7",
+            "motif": "storm"
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000046",
+            "title": "Android Application Development",
+            "description": "2011 · Introduction to Android Application Development, IM2 Office.",
+            "link": "",
+            "imageAssetId": null,
+            "color": "#4f809e",
+            "motif": "bot"
+          },
+          {
+            "id": "6966678e-32ba-4b68-a21e-000000000047",
+            "title": "K3 & Manajemen",
+            "description": "Pelatihan SMK3LL, investigasi insiden, work permit & JSA, leadership, komunikasi teknis, problem solving dan time management.",
+            "link": "",
+            "imageAssetId": null,
+            "color": "#bfa06d",
+            "motif": "community"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "displayName": "M. Syarifuddin Nangju, ST",
+      "profession": "SIGNALLING & SCADA ENGINEER",
+      "bio": "Engineer dengan pengalaman profesional di perkeretaapian, telekomunikasi, instrumentasi, jaringan IT, pengendalian mutu, dan manajemen konstruksi. Berfokus pada kualitas, keselamatan, serta keandalan sistem.",
+      "portraitAssetId": null,
+      "introLabel": "PROFIL PROFESIONAL"
+    },
+    "wallet": {
+      "color": "#112b40",
+      "materialPreset": "matte",
+      "animationPreset": "normal"
+    },
+    "background": {
+      "desktopVideoAssetId": null,
+      "mobileVideoAssetId": null,
+      "posterAssetId": null,
+      "overlayOpacity": 0.45,
+      "focalX": 50,
+      "focalY": 50,
+      "mobileFocalX": 50
+    },
+    "theme": {
+      "accent": "#e6b77b",
+      "fontPreset": "original",
+      "headingScale": 0.85,
+      "enterKeyAssetId": null
+    },
+    "cards": [
+      {
+        "id": "6966678e-32ba-4b68-a21e-000000000048",
+        "type": "profile",
+        "title": "Profil Profesional",
+        "subtitle": "Teknik Elektro & Telekomunikasi",
+        "description": "Engineer dengan pengalaman profesional di perkeretaapian, telekomunikasi, instrumentasi, jaringan IT, pengendalian mutu, dan manajemen konstruksi. Berfokus pada kualitas, keselamatan, serta keandalan sistem.",
+        "visible": true,
+        "color": "#e6b77b",
+        "imageAssetId": null,
+        "icon": "person",
+        "kind": "name",
+        "animatedIcon": 8121295,
+        "link": ""
+      }
+    ]
+  },
+  "media": {
+    "desktopVideo": "",
+    "mobileVideo": "",
+    "poster": "",
+    "portrait": "",
+    "enterKey": "",
+    "cards": {}
+  }
+}
